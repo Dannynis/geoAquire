@@ -1,0 +1,4 @@
+.history
+geo_acquisition_result.npz
+photometric_calibration.npz
+*.pyc
